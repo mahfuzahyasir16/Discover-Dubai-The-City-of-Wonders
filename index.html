@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discover Dubai</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+
+  body {
+    background: linear-gradient(135deg, #0077b6, #90e0ef, #ffafcc, #ffe066);
+    background-size: 300% 300%;
+    animation: gradientFlow 15s ease infinite;
+    color: #fff;
+    text-align: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  @keyframes gradientFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  header {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 2rem;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-shadow: 0 0 12px rgba(255,255,255,0.6);
+    border-bottom: 2px solid rgba(255,255,255,0.3);
+  }
+
+  .container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 2rem;
+    border-radius: 25px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.4);
+    backdrop-filter: blur(5px);
+    animation: fadeUp 1.2s ease;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: #fffae6;
+  }
+
+  .btn {
+    background: linear-gradient(45deg, #ffe066, #ffb703, #ffafcc);
+    color: #222;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    padding: 0.9rem 1.6rem;
+    margin: 0.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  }
+
+  .btn:hover {
+    transform: scale(1.08);
+    background: linear-gradient(45deg, #fffae6, #ffd166, #ef476f);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+  }
+
+  .content {
+    display: none;
+    text-align: left;
+    margin-top: 2rem;
+    background: rgba(255,255,255,0.25);
+    padding: 1.8rem;
+    border-radius: 15px;
+    animation: fadeIn 1s ease;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  h2 {
+    color: #ffe066;
+    border-bottom: 2px solid #ffe066;
+    margin-bottom: 1rem;
+    padding-bottom: 0.3rem;
+    font-size: 1.5rem;
+  }
+
+  p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #fff9e5;
+  }
+
+  ul {
+    margin-top: 0.5rem;
+    margin-left: 1.5rem;
+  }
+
+  li {
+    margin: 0.5rem 0;
+  }
+
+  footer {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 1rem;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    color: #fffbea;
+    margin-top: 3rem;
+    border-top: 2px solid rgba(255,255,255,0.2);
+  }
+
+  /* SECTION COLORS (unique glow) */
+  #about { border-left: 6px solid #ffd166; }
+  #population { border-left: 6px solid #06d6a0; }
+  #landmarks { border-left: 6px solid #ef476f; }
+  #economy { border-left: 6px solid #118ab2; }
+  #culture { border-left: 6px solid #8338ec; }
+  #festivals { border-left: 6px solid #ff8fab; }
+  #facts { border-left: 6px solid #38b000; }
+
+</style>
+</head>
+<body>
+
+  <header>Discover Dubai – The City of Wonders</header>
+
+  <div class="container">
+    <h3>✨ Click a button below to explore Dubai's colorful world ✨</h3>
+    <button class="btn" onclick="showContent('about')">🏙️ About Dubai</button>
+    <button class="btn" onclick="showContent('population')">👨‍👩‍👧 Population</button>
+    <button class="btn" onclick="showContent('landmarks')">🌆 Landmarks</button>
+    <button class="btn" onclick="showContent('economy')">💰 Economy</button>
+    <button class="btn" onclick="showContent('culture')">🎨 Culture</button>
+    <button class="btn" onclick="showContent('festivals')">🎉 Festivals & Lifestyle</button>
+    <button class="btn" onclick="showContent('facts')">⭐ Fun Facts</button>
+
+    <div id="about" class="content">
+      <h2>About Dubai</h2>
+      <p>
+        Dubai is one of the seven emirates of the <strong>United Arab Emirates (UAE)</strong>, located on the Arabian Gulf coast.  
+        Once a peaceful fishing and pearl-diving village, it has transformed into a dazzling city of skyscrapers, innovation, and dreams.  
+        Established in <strong>1833</strong>, Dubai’s growth story is powered by bold vision and determination.
+      </p>
+      <p>
+        Today, it stands as a global symbol of progress — home to futuristic buildings like the <strong>Burj Khalifa</strong> and iconic projects such as <strong>Palm Jumeirah</strong>.  
+        Dubai is also famous for its record-breaking creations, luxury lifestyle, and warm hospitality that welcomes millions of visitors every year.
+      </p>
+    </div>
+
+    <div id="population" class="content">
+      <h2>Population</h2>
+      <p>
+        Dubai is home to about <strong>3.6 million people (as of 2025) and there is also my father in dubai working in ostar and talking at night in botim or google meet and sometimes i show ppt about quizs and they solve it and today i have made a quiz</strong>.  
+        It’s one of the world’s most international cities, where people from over <strong>200 nationalities</strong> live and work together in harmony.  
+        Only around 15% of the population are Emirati citizens; the rest are expatriates.
+      </p>
+      <p>
+        The city’s population has grown due to its excellent quality of life, business opportunities, and world-class safety.  
+        Dubai also attracts families, students, and professionals seeking a vibrant and multicultural environment.
+      </p>
+    </div>
+
+    <div id="landmarks" class="content">
+      <h2>Famous Landmarks</h2>
+      <p>Dubai’s skyline is a wonderland of creativity and modern design. Must-see attractions include:</p>
+      <ul>
+        <li>🏗️ <strong>Burj Khalifa</strong> – The world’s tallest building, a symbol of human achievement.</li>
+        <li>🌴 <strong>Palm Jumeirah</strong> – A palm-shaped island visible from space.</li>
+        <li>⛵ <strong>Burj Al Arab</strong> – A luxurious hotel shaped like a sail.</li>
+        <li>🖼️ <strong>Dubai Frame</strong> – A golden structure connecting old and new Dubai.</li>
+        <li>💦 <strong>Dubai Fountain</strong> – Dancing water jets that move to music and lights.</li>
+        <li>🏖️ <strong>Jumeirah Beach</strong> – A relaxing spot by turquoise waves and golden sand.</li>
+      </ul> Muhmah's three tovers they have three tovers first vet second lab thrid gallery
+    </div>
+
+    <div id="economy" class="content">
+      <h2>Economy</h2>
+      <p>
+        Dubai’s economy has evolved far beyond oil.  
+        Today, it thrives on <strong>tourism, aviation, trade, finance, and technology</strong>.  
+        The city’s <strong>free zones</strong> offer tax benefits and attract thousands of international companies.
+      </p>
+      <p>
+        <strong>Dubai International Airport</strong> is one of the world’s busiest, and <strong>Jebel Ali Port</strong> is a global logistics hub.  
+        With futuristic projects like <strong>Expo City Dubai</strong> and plans for a <strong>Smart Dubai 2030</strong>, the city continues to innovate toward sustainability and digital transformation.
+      </p>
+    </div>
+
+    <div id="culture" class="content">
+      <h2>Culture</h2>
+      <p>
+        Dubai’s culture reflects its Emirati heritage and Islamic traditions — kindness, respect, and generosity are highly valued.  
+        Traditional music, poetry, camel racing, and Arabian cuisine are still loved today.  
+        Arabic is the official language, but English is widely spoken everywhere.
+      </p>
+      <p>
+        The city beautifully blends tradition and modernity: you’ll find futuristic skyscrapers next to peaceful mosques, and high-end malls beside traditional souks filled with spices, perfumes, and gold.
+      </p>
+    </div>
+
+    <div id="festivals" class="content">
+      <h2>Festivals & Lifestyle</h2>
+      <p>
+        Dubai celebrates both Islamic and international festivals, making it a city that never stops shining.  
+        During <strong>Ramadan</strong>, the city glows with lights and Iftar gatherings.  
+        <strong>Eid al-Fitr</strong> and <strong>Eid al-Adha</strong> bring joy, family visits, and giving.
+      </p>
+      <ul>
+        <li>🎇 <strong>Dubai Shopping Festival</strong> – A month of fireworks, concerts, and mega sales.</li>
+        <li>🍴 <strong>Dubai Food Festival</strong> – Tastes from around the world.</li>
+        <li>🎭 <strong>Dubai International Film Festival</strong> – Celebrating global cinema.</li>
+        <li>🇦🇪 <strong>UAE National Day</strong> – December 2, a day of parades, flags, and unity.</li>
+      </ul>
+      <p>
+        Dubai’s lifestyle is exciting yet family-friendly — with beaches, theme parks, art galleries, and green spaces all across the city.
+      </p>
+    </div>
+
+    <div id="facts" class="content">
+      <h2>Fun Facts About Dubai</h2>
+      <ul>
+        <li>🚗 Dubai police cars include Lamborghinis, Ferraris, and even Bugattis!</li>
+        <li>🌸 The <strong>Dubai Miracle Garden</strong> has over 150 million flowers.</li>
+        <li>🏜️ Rain is rare — the city averages less than 10 days of rain each year.</li>
+        <li>🕌 The Burj Khalifa’s top floors can see the sunset twice in one evening!</li>
+        <li>🌎 Around 90% of the population are foreigners from all over the world.</li>
+        <li>🚀 Dubai plans to build a “Martian City” for space research in the desert.</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>© 2025 Explore Dubai | Made with ❤️ by Mahfuzah</footer>
+
+  <script>
+    function showContent(id) {
+      const sections = document.querySelectorAll('.content');
+      sections.forEach(sec => sec.style.display = 'none');
+      const target = document.getElementById(id);
+      if (target) {
+        target.style.display = 'block';
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+  </script>
+
+</body>
+</html>
